@@ -1,6 +1,6 @@
 # FMR
 
-**F**ilter, **M**ap, **R**educe — a from-scratch implementation of the
+**F**ilter, **M**ap, **R**educe , a from-scratch implementation of the
 classic functional programming trio, built to understand how higher-order
 functions actually work under the hood.
 
@@ -39,7 +39,7 @@ reduceX(add, [1, 2, 3, 4])
 `reduceX` hardcodes the accumulator's starting value at `0`. That's correct
 for sum-style reductions, but would give wrong results for something like
 multiplication (which needs a starting value of `1`). Left as-is for now
-since this was built for the addition use case — a natural next step would
+since this was built for the addition use case , a natural next step would
 be to accept an optional starting value.
 
 ## Possible extensions
